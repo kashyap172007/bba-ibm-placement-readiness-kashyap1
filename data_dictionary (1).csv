@@ -1,0 +1,11 @@
+Field,Type / Measurement,Description,Modeler role
+Student_ID,String / Nominal,Anonymous synthetic record identifier,Record ID / None
+Attendance_Percent,Numeric / Continuous,Attendance percentage (40–100),Input
+CGPA,Numeric / Continuous,Cumulative GPA on a 10-point scale,Input
+Aptitude_Score,Numeric / Continuous,Aptitude assessment score (0–100),Input
+Communication_Score,Numeric / Continuous,Communication assessment score (0–100),Input
+Technical_Score,Numeric / Continuous,Technical assessment score (0–100),Input
+Internship_Completed,String / Flag,Whether an internship was completed,Input
+Projects_Count,Integer / Continuous,Number of completed academic/personal projects,Input
+Backlogs,Integer / Continuous,Number of current/past backlogs recorded,Input
+Placement_Readiness,String / Nominal,Target class: Ready or Not_Ready,Target
